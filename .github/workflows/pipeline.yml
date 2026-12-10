@@ -39,3 +39,5 @@ jobs:
       pages: write # GitHub Pages
       attestations: write # release provenance
     secrets: inherit # zizmor: ignore[secrets-inherit] the only way GitHub Environment secrets reach a reusable workflow
+    # CI and releases only. To deploy, or for CI extras, add a `with:` block here: every
+    # target with an example is in templates/pipeline.yml of chrispivonka/github-actions.
